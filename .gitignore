@@ -1,0 +1,14 @@
+# R
+*.Rproj
+.Rhistory
+.RData
+.Ruserdata
+
+# 数据和结果
+data/raw/*
+results/
+figures/
+
+# 系统文件
+.DS_Store
+Thumbs.db
