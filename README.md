@@ -1,5 +1,4 @@
-# scRNAseq-system-immunology-demo-2026103704
-## 项目概述
+# scRNAseq-system-immunology-demo-2026101599
 此存储库包含使用 Seurat 进行基本 scRNA-seq 分析工作流的 R 脚本。该项目专为医学组学和系统免疫学研究而设计，特别是免疫细胞分析。
 
 ## 研究领域
